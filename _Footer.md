@@ -1,0 +1,30 @@
+introduction
+---------------
+This is our agile project,our group is （no.42）
+- Cristin  
+- Kikko  
+- Simpson 
+- Arthur                                      
+
+Stakeholder register
+[Stakeholder](https://github.com/Xueyinan123/kiko/blob/fb740bece7063bf9850ba241bd7bb64a64bad43b/group%2042/b/Stakeholder%20register%20sample%20(3).docx)
+---------------
+persona
+[persona](https://github.com/Xueyinan123/kiko/blob/fb740bece7063bf9850ba241bd7bb64a64bad43b/group%2042/c/PERSONA%20TEMPLATE%20(1)(2).docx)
+---------------
+Resource list
+---------------
+Deliverables|Resource name|Amount of resources|Cost
+|------|-----|-----|------|
+task|description||
+|1.0 planning|team member meeting|2 hour x 5$|100$|
+Meeting reports
+---------------
+Gantt chart
+[gantt](https://github.com/Xueyinan123/kiko/blob/fb740bece7063bf9850ba241bd7bb64a64bad43b/group%2042/d/Agile%20Gantt%20chart(1).xlsx)
+---------------
+Risk register
+---------------
+User acceptance testing
+[User](https://github.com/Xueyinan123/kiko/blob/fb740bece7063bf9850ba241bd7bb64a64bad43b/User%20Acceptance%20Tests%20(1).xlsx)
+---------------
