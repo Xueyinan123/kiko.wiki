@@ -16,8 +16,7 @@ This is our agile project,our group is （no.42）
 
 
 
-Resource list
----------------
+# Resource list
 task|description|Resource name|Amount of resources|Cost|
 |------|-----|-----|------|------|
 |Start|Planning prepare meeting|Team members meeting|2 hours|0$|
@@ -26,7 +25,7 @@ task|description|Resource name|Amount of resources|Cost|
 |Total||||3900$|
 
 
-#Meeting reports
+# Meeting reports
 [Iteration1](https://github.com/Xueyinan123/kiko/blob/cd3f583b98a39fb4a4648277d1e4bd1d9c0dfd21/group%2042/a/%E4%B8%80.docx)
 [Iteration2](https://github.com/Xueyinan123/kiko/blob/cd3f583b98a39fb4a4648277d1e4bd1d9c0dfd21/group%2042/a/%E4%BA%8C.docx)
 [Iteration3](https://github.com/Xueyinan123/kiko/blob/cd3f583b98a39fb4a4648277d1e4bd1d9c0dfd21/group%2042/a/Group%20Meeting%20Report%20template1.docx)
