@@ -7,7 +7,7 @@ This is our agile project,our group is （no.42）
 - Arthur                                      
 
 # Stakeholder register
-[Stakeholder](https://github.com/Xueyinan123/kiko/blob/fb740bece7063bf9850ba241bd7bb64a64bad43b/group%2042/b/Stakeholder%20register%20sample%20(3).docx)
+
 
 
 
