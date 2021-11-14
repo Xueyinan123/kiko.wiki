@@ -19,10 +19,13 @@ This is our agile project,our group is （no.42）
 # Resource list
 task|description|Resource name|Amount of resources|Cost|
 |------|-----|-----|------|------|
-|Start|Planning prepare meeting|Team members meeting|2 hours|0$|
-|Find gaps|About creating app content|online courses|4 hours|3500$|
-|fill gaps|Complete courses|refer to fourth courses|8 hours|400$|
-|Total||||3900$|
+|1.0 Planning(phase)1.1 Prepare a meeting1.2 Consultation with stakeholder|Planning prepare meeting|Team members meeting (workshop) 
+Minutes of the meeting |4 hours|4x30$= 120$  |
+|2.0 Design and develop2.1 Design a web page  2.2 Design a user requirement chart|About creating app content|Laptop Designer|2 laptops |2x500$ = 1000$ 
+1x250$ =250$|
+|3.0 Check 3.1 Check the website3.2 Check the users’ information|Make sure each part of the project is correct|Laptop programmer|2 laptops 1 programmer|1 x200$ =200$ 1 programmer x15h x 100$=1500$|
+|4.0 Testing(phase) 4.1 Inside testing 4.2 User testing 4.3 Unite testing|Improve the website and doing more testing|Tester|2 laptops 2 testers|2 testers x 2h x50$ =200$|
+|Total||||3270$ NZ |
 
 
 # Meeting 1
